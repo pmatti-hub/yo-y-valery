@@ -1,0 +1,224 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Valery, for you</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            background: linear-gradient(135deg, #ff6b9d 0%, #ffc3d4 50%, #ff1744 100%);
+            font-family: 'Georgia', serif;
+            min-height: 100vh;
+            padding: 20px;
+        }
+
+        .container {
+            max-width: 900px;
+            margin: 0 auto;
+            background: rgba(255, 255, 255, 0.95);
+            border-radius: 30px;
+            padding: 40px;
+            box-shadow: 0 20px 60px rgba(255, 20, 100, 0.3);
+        }
+
+        .header {
+            text-align: center;
+            margin-bottom: 40px;
+            padding: 30px;
+            background: linear-gradient(135deg, #ff1744 0%, #ff6b9d 100%);
+            border-radius: 20px;
+            box-shadow: 0 10px 30px rgba(255, 20, 100, 0.4);
+        }
+
+        h1 {
+            color: white;
+            font-size: 3em;
+            text-shadow: 3px 3px 6px rgba(0,0,0,0.2);
+            margin-bottom: 15px;
+            animation: pulse 2s ease-in-out infinite;
+        }
+
+        @keyframes pulse {
+            0%, 100% { transform: scale(1); }
+            50% { transform: scale(1.05); }
+        }
+
+        .date {
+            color: white;
+            font-size: 1.8em;
+            font-weight: bold;
+            text-shadow: 2px 2px 4px rgba(0,0,0,0.2);
+            letter-spacing: 2px;
+        }
+
+        .hello-kitty {
+            text-align: center;
+            margin: 30px 0;
+        }
+
+        .hello-kitty img {
+            width: 120px;
+            height: 120px;
+            animation: float 3s ease-in-out infinite;
+        }
+
+        @keyframes float {
+            0%, 100% { transform: translateY(0px); }
+            50% { transform: translateY(-15px); }
+        }
+
+        .poem-section {
+            margin: 50px 0;
+            padding: 30px;
+            background: linear-gradient(135deg, #ffe0e8 0%, #ffc3d4 100%);
+            border-radius: 20px;
+            border: 3px solid #ff6b9d;
+            box-shadow: 0 10px 30px rgba(255, 107, 157, 0.2);
+        }
+
+        .photo {
+            text-align: center;
+            margin-bottom: 25px;
+        }
+
+        .photo img {
+            max-width: 100%;
+            height: auto;
+            border-radius: 20px;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.2);
+            border: 5px solid #ff1744;
+        }
+
+        .poem {
+            text-align: center;
+            color: #d81b60;
+            font-size: 1.3em;
+            line-height: 1.8;
+            font-style: italic;
+            margin-top: 20px;
+        }
+
+        .poem p {
+            margin: 10px 0;
+        }
+
+        .footer {
+            text-align: center;
+            margin-top: 50px;
+            padding: 30px;
+            background: linear-gradient(135deg, #ff1744 0%, #ff6b9d 100%);
+            border-radius: 20px;
+            box-shadow: 0 10px 30px rgba(255, 20, 100, 0.4);
+        }
+
+        .footer h2 {
+            color: white;
+            font-size: 2.5em;
+            text-shadow: 3px 3px 6px rgba(0,0,0,0.2);
+            animation: heartbeat 1.5s ease-in-out infinite;
+        }
+
+        @keyframes heartbeat {
+            0%, 100% { transform: scale(1); }
+            25% { transform: scale(1.1); }
+            50% { transform: scale(1); }
+        }
+
+        .hearts {
+            font-size: 2em;
+            color: #ff1744;
+            margin: 20px 0;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <h1>💕 Valery, for you 💕</h1>
+            <p class="date">16/07/23</p>
+        </div>
+
+        <div class="hello-kitty">
+            <img src="https://i.pinimg.com/originals/63/6e/05/636e0583a2c0e15a4e056a5403f01f5d.gif" alt="Hello Kitty">
+        </div>
+
+        <div class="poem-section">
+            <div class="photo">
+                <!-- FOTO 1: Reemplaza la URL entre comillas con tu foto de Imgur o tu carpeta -->
+                <img src="fotos/foto1.jpg" alt="Nuestra foto 1">
+            </div>
+            <div class="poem">
+                <p>En tus ojos encuentro mi universo,</p>
+                <p>En tu sonrisa, la razón de mis versos,</p>
+                <p>Cada momento a tu lado es un regalo,</p>
+                <p>Eres el amor que siempre he soñado.</p>
+            </div>
+        </div>
+
+        <div class="hello-kitty">
+            <img src="https://i.pinimg.com/originals/b0/e6/2d/b0e62d0a98d17d7c8f5e6f5e5e5f5f5f.gif" alt="Hello Kitty">
+        </div>
+
+        <div class="poem-section">
+            <div class="photo">
+                <!-- FOTO 2: Reemplaza la URL entre comillas con tu foto de Imgur o tu carpeta -->
+                <img src="fotos/foto2.jpg" alt="Nuestra foto 2">
+            </div>
+            <div class="poem">
+                <p>Tu risa es melodía que alegra mi existir,</p>
+                <p>Tu abrazo, el refugio donde quiero vivir,</p>
+                <p>Contigo el tiempo vuela y se detiene a la vez,</p>
+                <p>Eres mi hoy, mi siempre y mi después.</p>
+            </div>
+        </div>
+
+        <div class="hello-kitty">
+            <img src="https://i.pinimg.com/originals/8f/6a/2c/8f6a2c5e5e5e5e5e5e5e5e5e5e5e5e5e.gif" alt="Hello Kitty">
+        </div>
+
+        <div class="poem-section">
+            <div class="photo">
+                <!-- FOTO 3: Reemplaza la URL entre comillas con tu foto de Imgur o tu carpeta -->
+                <img src="fotos/foto3.jpg" alt="Nuestra foto 3">
+            </div>
+            <div class="poem">
+                <p>Cada día contigo es una nueva aventura,</p>
+                <p>Tu amor es la más hermosa de las locuras,</p>
+                <p>En tu mirada encuentro paz y pasión,</p>
+                <p>Eres dueña completa de mi corazón.</p>
+            </div>
+        </div>
+
+        <div class="hello-kitty">
+            <img src="https://i.pinimg.com/originals/63/6e/05/636e0583a2c0e15a4e056a5403f01f5d.gif" alt="Hello Kitty">
+        </div>
+
+        <div class="poem-section">
+            <div class="photo">
+                <!-- FOTO 4: Reemplaza la URL entre comillas con tu foto de Imgur o tu carpeta -->
+                <img src="fotos/foto4.jpg" alt="Nuestra foto 4">
+            </div>
+            <div class="poem">
+                <p>No hay distancia que pueda separarnos,</p>
+                <p>No hay momento que pueda olvidarnos,</p>
+                <p>Eres mi complemento, mi mitad perfecta,</p>
+                <p>El amor de mi vida, mi alma selecta.</p>
+            </div>
+        </div>
+
+        <div class="hearts">
+            💖 💝 💗 💓 💕
+        </div>
+
+        <div class="footer">
+            <h2>Te amo mi negrita ❤️</h2>
+        </div>
+    </div>
+</body>
+</html>
